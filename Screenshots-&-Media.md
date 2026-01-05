@@ -1,24 +1,19 @@
-# Screenshots & Media
 
-Place your screenshots and media in the repository and reference them in README.
+# 📸 Screenshots & Media
 
-## README Examples
-```markdown
 ### Main Interface
-![Main Interface](main.jpg)
+![Main Interface](https://github.com/sempogi/KaraokeHd/blob/main/main.jpg?raw=true)
 
 ### Karaoke Display
-![Karaoke Display](karaoke.jpg)
+![Karaoke Display](https://github.com/sempogi/KaraokeHd/blob/main/karaoke.jpg?raw=true)
 
 ### Recorder Feature
-![Recorder](recorder.jpg)
+![Recorder](https://github.com/sempogi/KaraokeHd/blob/main/recorder.jpg?raw=true)
 
 ### Video Background Support
-![Video Background](video.jpg)
-```
+![Video Background](https://github.com/sempogi/KaraokeHd/blob/main/video.jpg?raw=true)
 
-## Live Demo Link Block
-```markdown
+
 ## 🔗 Live Demo
 [Click here to launch KaraokeHD](https://sempogi.github.io/KaraokeHd/index.html)
 
@@ -27,4 +22,3 @@ Place your screenshots and media in the repository and reference them in README.
     <img src="https://img.shields.io/badge/Open%20KaraokeHD-Click%20Here-brightgreen?style=for-the-badge" alt="Open KaraokeHD">
   </a>
 </p>
-
