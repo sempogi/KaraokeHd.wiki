@@ -17,3 +17,5 @@ If you enjoy KaraokeHD and want to support its development, you can donate via:
 ![GCash QR](https://github.com/sempogi/KaraokeHd/blob/main/gacash.jpg?raw=true)
 
 
+
+
