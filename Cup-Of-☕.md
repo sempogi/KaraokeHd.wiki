@@ -10,7 +10,7 @@ If you enjoy KaraokeHD and want to support its development, you can donate via:
 [![PayPal QR](pal.jpg)](https://www.paypal.me/semsabiduria)
 
 **Maya**  
-[![Maya QR](maya.jph)](YOUR-MAYA-LINK)
+[![Maya QR](maya.jpg)](YOUR-MAYA-LINK)
 
 **GCash**  
 [![GCash QR](gacash.jpg)](YOUR-GCASH-LINK)
