@@ -8,7 +8,7 @@
 ![Karaoke Display](https://github.com/sempogi/KaraokeHd/blob/main/karaoke.jpg?raw=true)
 
 ### Recorder Feature
-![Recorder](https://github.com/sempogi/KaraokeHd/blob/main/recorder.jpg?raw=true)
+![Recorder](https://github.com/sempogi/KaraokeHd/blob/main/recoder.jpg?raw=true)
 
 ### Video Background Support
 ![Video Background](https://github.com/sempogi/KaraokeHd/blob/main/video.jpg?raw=true)
