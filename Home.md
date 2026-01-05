@@ -16,7 +16,7 @@ Welcome to the **KaraokeHD** Wiki. This space documents how to use, configure, a
 - [[Release Notes]]
 - [[Changelog]]
 - [[License & Use]]
-- [[Cup Of ☕]]
+- [[Support this Project]]
 
 ## About
 **KaraokeHD** is a standalone, serverless HTML app that plays MIDI/KAR files, renders real karaoke displays, supports video backgrounds, and includes a recorder. Audio processing is browser-based via inline JavaScript (Web Audio API). No commercial third‑party plugins and no `midi.js`.
