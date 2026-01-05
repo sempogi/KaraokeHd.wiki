@@ -7,12 +7,12 @@ If you enjoy KaraokeHD and want to support its development, you can donate via:
 ### Scan or Click QR Codes
 
 **PayPal**  
-[![PayPal QR](pal.png)](https://www.paypal.me/semsabiduria)
+[![PayPal QR](pal.jpg)](https://www.paypal.me/semsabiduria)
 
 **Maya**  
-[![Maya QR](maya.png)](YOUR-MAYA-LINK)
+[![Maya QR](maya.jph)](YOUR-MAYA-LINK)
 
 **GCash**  
-[![GCash QR](gcash.png)](YOUR-GCASH-LINK)
+[![GCash QR](gacash.jpg)](YOUR-GCASH-LINK)
 
 
