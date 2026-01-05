@@ -1,22 +1,29 @@
-# Screenshots & Media
+# 📸 Screenshots & Live Demo
 
 ### Main Interface
-![Main Interface](main.jpg)
+!Main Interface
 
 ### Karaoke Display
-![Karaoke Display](karaoke.jpg)
+!Karaoke Display
 
 ### Recorder Feature
-![Recorder](recorder.jpg)
+!Recorder
 
 ### Video Background Support
-![Video Background](video.jpg]
+!Video Background
 
-## Live Demo Link Block
+---
 
 ## 🔗 Live Demo
-[Click here to launch KaraokeHD](https://sempogi.github.io/KaraokeHd/index.html)
+Click here to launch KaraokeHD
 
+<p align="center">
+  https://sempogi.github.io/KaraokeHd/index.html
+    https://img.shields.io/badge/Open%20KaraokeHD-Click%20Here-brightgreen?style=for-the-badge
+  </a>
+</p>
 
+---
 
-
+> **Note:** GitHub does not allow `<iframe>` in README files for security reasons.  
+If you want an embedded preview, use **GitHub Pages** or add it to your **Wiki**.
