@@ -10,9 +10,9 @@ If you enjoy KaraokeHD and want to support its development, you can donate via:
 [![PayPal QR](https://github.com/sempogi/KaraokeHd/blob/main/pal.jpg?raw=true)](https://www.paypal.me/semsabiduria)
 
 **Maya**  
-[![Maya QR](https://github.com/sempogi/KaraokeHd/blob/main/maya.jpg?raw=true)](YOUR-MAYA-LINK)
+[![Maya QR](https://github.com/sempogi/KaraokeHd/blob/main/maya.jpg?raw=true)]
 
 **GCash**  
-[![GCash QR](https://github.com/sempogi/KaraokeHd/blob/main/gacash.jpg?raw=true)](YOUR-GCASH-LINK)
+[![GCash QR](https://github.com/sempogi/KaraokeHd/blob/main/gacash.jpg?raw=true)
 
 
